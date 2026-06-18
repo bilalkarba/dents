@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "temp-dental": {
+    "rabat-dental-center": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:class": {
@@ -38,7 +38,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/temp-dental",
+            "outputPath": "dist/rabat-dental-center",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -82,10 +82,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "temp-dental:build:production"
+              "buildTarget": "rabat-dental-center:build:production"
             },
             "development": {
-              "buildTarget": "temp-dental:build:development"
+              "buildTarget": "rabat-dental-center:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -93,7 +93,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "buildTarget": "temp-dental:build"
+            "buildTarget": "rabat-dental-center:build"
           }
         },
         "test": {
@@ -116,5 +116,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "cc362c35-6e0a-468d-a9e9-fd431c5505da"
   }
 }
